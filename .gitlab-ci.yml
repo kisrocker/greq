@@ -4,7 +4,7 @@ stages:
 
 variables:
   APP_NAME: greq
-  GO_VERSION: "1.23"
+  GO_VERSION: "1.26.1"
 
 # ── Build binaries for all platforms ──────────────────────────────────────────
 
