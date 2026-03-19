@@ -1,0 +1,10 @@
+.greq
+
+# Built binaries
+greq
+greq.exe
+dist/
+
+# Go build cache
+*.test
+*.out
